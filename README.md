@@ -45,6 +45,6 @@ project_folder
 │   ├── test.csv
 │   └── TargetMarketing_Output.xlsx
 │
-├── TargetMarketing_Classification.ipynb
+├── Target Marketing.ipynb
 └── README.md
 ```
